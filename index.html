@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lunch Date Invite</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+background:#fff4f6;
+text-align:center;
+margin:0;
+padding:30px;
+}
+
+.container{
+max-width:700px;
+margin:auto;
+}
+
+img{
+width:100%;
+max-width:450px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+margin-top:20px;
+}
+
+h1{
+color:#333;
+}
+
+.buttons{
+margin-top:30px;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:8px;
+margin:10px;
+cursor:pointer;
+}
+
+.yes{
+background:#ff4d6d;
+color:white;
+}
+
+.no{
+background:#ddd;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+</style>
+
+<script>
+function sayYes(){
+window.location.href="https://wa.me/+917904597870?text=Hey!%20Lunch%20date%20accepted%20😊";
+}
+
+function sayNo(){
+alert("That's okay... but now lunch for 2 is awkwardly reserved 😅");
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>I Think You're Amazing</h1>
+<h2>Be My Lunch Date?</h2>
+
+<img src="https://drive.google.com/file/d/1soLdVKeqKu0Ulnr-aSLzjnU8OlmibwI2/view?usp=drivesdk">
+
+<div class="buttons">
+<button class="yes" onclick="sayYes()">YES ❤️</button>
+<button class="no" onclick="sayNo()">NO 😬</button>
+</div>
+
+</div>
+
+</body>
+</html>
